@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio — Amira Ashraf</title>
+    <meta name="description" content="Amira Ashraf — Frontend Developer portfolio.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <nav class="nav">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">🌓</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero hero-pink hero-full reveal" data-reveal>
+            <div class="aurora" aria-hidden="true"></div>
+            <div class="container hero-center">
+                <h1><span class="reveal-shimmer">Hello, I'm <span class="accent">Amira Ashraf</span></span> <span
+                        class="emoji">🌸</span></h1>
+                <p>Full‑Stack Developer — Frontend (HTML, CSS, JavaScript) & Backend (Node.js, .NET C# MVC/Blazor)<br>✨
+                    Turning ideas into beautiful & modern websites</p>
+                <div class="cta center">
+                    <a href="#projects" class="btn primary pill grow">🌷 <span>Get Started</span></a>
+                    <a href="#about" class="btn outline pill grow">💫 <span>Learn More</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-gradient reveal" data-reveal>
+            <div class="aurora" aria-hidden="true"></div>
+            <div class="about-wrap container">
+                <div class="about-text">
+                    <h2><span class="reveal-shimmer">About Me</span> <span class="emoji">🌸</span></h2>
+                    <p class="lead" data-anim="up">Hi! I'm <strong class="accent-text">Amira</strong> ✨, a
+                        <strong>Computer Science student</strong> passionate about Full‑Stack Development.
+                    </p>
+                    <p class="lead" data-anim="right">I practice by building <strong
+                            class="accent-text">dashboards</strong>, <strong class="accent-text">ERP modules</strong>,
+                        and full websites. I love <strong class="accent-text">smooth and elegant user
+                            experiences</strong> and turning ideas into real designs.</p>
+                    <p class="lead" data-anim="left">My tools: <strong class="accent-text">HTML, CSS, JavaScript,
+                            Node.js, .NET (C#) — MVC & Blazor</strong>. I focus on UI/UX, tiny details, and calm colors
+                        ✨</p>
+                    <div class="cta" data-anim="up">
+                        <a href="#projects" class="btn primary pill grow">🌷 See My Work</a>
+                    </div>
+                </div>
+                <div class="about-photo" data-anim="right">
+                    <div class="photo-frame">
+                        <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?q=80&w=1080&auto=format&fit=crop"
+                            alt="Female programmer coding" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section container reveal" data-reveal>
+            <h2>My Projects</h2>
+            <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+        </section>
+
+        <section id="skills" class="section container reveal" data-reveal>
+            <h2 class="reveal-shimmer">My Skills</h2>
+            <div class="skills-list" id="skillsProgress"></div>
+        </section>
+
+        <section id="contact" class="section container reveal" data-reveal>
+            <h2>Get in Touch</h2>
+            <p>Feel free to reach out via any of the platforms below 🌸</p>
+            <div class="contact-cards">
+                <a class="card" href="https://www.linkedin.com/in/amira-ashraf-5578b6305/" target="_blank"
+                    rel="noopener">
+                    <strong>LinkedIn</strong>
+                    <span>linkedin.com/in/amira-ashraf-5578b6305</span>
+                </a>
+                <a class="card" href="https://github.com/amiraashraf0210" target="_blank" rel="noopener">
+                    <strong>GitHub</strong>
+                    <span>github.com/amiraashraf0210</span>
+                </a>
+                <a class="card" href="tel:01018690996">
+                    <strong>Phone</strong>
+                    <span>01018690996</span>
+                </a>
+                <a class="card" href="mailto:amiraashraf0210@gmail.com">
+                    <strong>Email</strong>
+                    <span>amiraashraf0210@gmail.com</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© <span id="year"></span> Amira Ashraf — Made with ❤️</small>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
