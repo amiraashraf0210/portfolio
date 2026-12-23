@@ -132,8 +132,8 @@
     "category": "game",
     "title_en": "Cartoon Joy (Interactive Mini-Games)",
     "title_ar": "Cartoon Joy — لعبة تفاعلية بثلاث تجارب",
-    "description_en": "Interactive web game featuring three distinct play modes: Stitch treasure adventure, classic Hangman, and Detective Conan mystery solving.",
-    "description_ar": "لعبة ويب تفاعلية بثلاث تجارب مختلفة: مغامرة ستيتش للبحث عن الكنز، لعبة Hangman للكلمات، وحل الألغاز في المحقق كونان.",
+    "description_en": "Interactive web game featuring three distinct play modes: Stitch treasure adventure, classic Hangman, and Detective Conan mystery solving. (Designed for desktop screens.)",
+    "description_ar": "لعبة ويب تفاعلية بثلاث تجارب مختلفة: مغامرة ستيتش للبحث عن الكنز، لعبة Hangman للكلمات، وحل الألغاز في المحقق كونان. (مصممة لشاشات الكمبيوتر وليست للهاتف.)",
     "highlights_en": [
       "Stitch Game: explore paths, gather clues, and find the treasure",
       "Hangman: classic word-guessing challenge with limited attempts",
@@ -152,7 +152,6 @@
       "Game"
     ],
     "date": "2025-03",
-    "demo": "https://amiraashraf0210.github.io/Discovery-Game-v2/",
     "code": "https://github.com/amiraashraf0210/Discovery-Game-v2"
   }
 ]
