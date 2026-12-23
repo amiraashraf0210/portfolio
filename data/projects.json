@@ -1,1 +1,158 @@
-[]
+[
+  {
+    "id": "la-seine-chocolate",
+    "category": "web",
+    "title_en": "La Seine Luxury Chocolate Store",
+    "title_ar": "متجر La Seine للشوكولاتة الفاخرة",
+    "description_en": "Bilingual (Arabic RTL / English) e-commerce storefront for an Egyptian luxury chocolate brand with flavor selection, WhatsApp quick checkout, and a protected order management dashboard.",
+    "description_ar": "متجر إلكتروني ثنائي اللغة (عربي / إنجليزي) لعلامة شوكولاتة مصرية فاخرة، مع بحث وتصفية حسب النوع والنكهة، سلة مشتريات وطلب سريع عبر واتساب، ولوحة إدارة محمية لمتابعة الطلبات.",
+    "highlights_en": [
+      "Full Arabic RTL and English bilingual interface with instant language switching",
+      "Shop page with live search, sorting, and filtering by type & flavor",
+      "Product customization for box flavors and custom gift notes",
+      "Shopping cart with quick WhatsApp order flow and discount pricing display",
+      "Protected admin dashboard for order tracking"
+    ],
+    "highlights_ar": [
+      "واجهة عربية RTL وإنجليزية مع التبديل الفوري بينهما",
+      "صفحة متجر بالبحث والترتيب والتصفية حسب النوع والنكهة",
+      "صفحة منتج لاختيار نكهة العلبة وإضافة ملاحظات خاصة على الطلب",
+      "سلة مشتريات وطلب سريع عبر واتساب مع عرض الأسعار قبل الخصم وبعده",
+      "لوحة إدارة محمية بتسجيل دخول لمتابعة الطلبات"
+    ],
+    "image": "images/la-seine-home.png",
+    "tags": [
+      "Next.js",
+      "React",
+      "E-Commerce",
+      "RTL/LTR",
+      "Responsive"
+    ],
+    "date": "2026-12",
+    "demo": "https://laseinechocolate.com/ar"
+  },
+  {
+    "id": "sandals-whatsapp-sales",
+    "category": "ai",
+    "title_en": "WhatsApp AI Sales System for UAE Store",
+    "title_ar": "نظام مبيعات واتساب لمتجر صنادل إماراتي مع بوت ذكي",
+    "description_en": "Smart WhatsApp sales bot responding in Emirati dialect integrated with Shopify inventory, Paymob payment links, n8n workflows, and a full operations dashboard. (Live preview is unavailable because this is a private, password-protected client dashboard — screenshots show demo data.)",
+    "description_ar": "بوت مبيعات ذكي يرد على العملاء باللهجة الإماراتية، مربوط بـ Shopify وPaymob وواتساب وn8n، مع لوحة تحكم لمتابعة المحادثات والطلبات والدفعات. (المعاينة الحية غير متاحة لأن اللوحة محمية بكلمة مرور وخاصة بالعميل — الصور من نسخة عرض تجريبية.)",
+    "highlights_en": [
+      "AI bot checks real-time product availability & sizes directly from Shopify",
+      "Collects full order details (product, size, color, delivery address) in chat",
+      "Sends Paymob payment links or registers Cash on Delivery automatically",
+      "Live handoff button pauses the bot so a human agent can take over",
+      "Orders & customers tables with payment status filtering and full system logs"
+    ],
+    "highlights_ar": [
+      "يتحقق البوت من توفر المنتج والمقاسات مباشرة من Shopify",
+      "يجمع بيانات الطلب (المنتج، المقاس، اللون، عنوان التوصيل) داخل المحادثة",
+      "يرسل رابط الدفع عبر Paymob أو يسجل الطلب بالدفع عند الاستلام",
+      "زر لإيقاف البوت وتحويل المحادثة إلى موظف للرد بنفسه",
+      "جداول طلبات وعملاء مع بحث وتصفية وسجل كامل لأحداث النظام"
+    ],
+    "image": "images/sandal-sales-overview.png",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "n8n",
+      "Shopify",
+      "Paymob",
+      "WhatsApp Bot"
+    ],
+    "date": "2026-12"
+  },
+  {
+    "id": "studio-pos-whatsapp",
+    "category": "ai",
+    "title_en": "Multi-Branch Photo Studio POS & Bot",
+    "title_ar": "نظام كاشير وإدارة لاستوديو تصوير مع بوت واتساب",
+    "description_en": "Full-stack multi-branch studio management dashboard & POS featuring offline-first checkout, automated inventory deduction, profit analytics, WhatsApp booking bot, and n8n daily owner reports. (Live preview is unavailable because this is a private, password-protected dashboard — screenshots show demo data.)",
+    "description_ar": "لوحة إدارة ونظام كاشير عربي متكامل لاستوديو تصوير متعدد الفروع (وليس الموقع التعريفي)، يجمع الكاشير والمخزون والحسابات ومحادثات العملاء وبوت واتساب ومسارات أتمتة n8n. (المعاينة الحية غير متاحة لأن اللوحة محمية بكلمة مرور وخاصة بالعميل — الصور من نسخة عرض تجريبية.)",
+    "highlights_en": [
+      "Offline-resilient POS screen that queues transactions and syncs without duplicates",
+      "Shift management, discounts, and refunds with owner approval controls",
+      "Owner dashboard comparing sales & profitability across branches with Excel export",
+      "Automatic per-branch material & inventory deduction on every sale",
+      "WhatsApp bot & n8n workflows for bookings, invoice alerts, and daily reports"
+    ],
+    "highlights_ar": [
+      "شاشة كاشير تحفظ العمليات عند انقطاع الإنترنت ثم تزامنها دون تكرار الفواتير",
+      "إدارة الورديات والخصومات والمرتجعات بموافقة المالك",
+      "لوحة للمالك تعرض المبيعات والربحية والمقارنة بين الفروع مع تصدير Excel",
+      "متابعة الخامات في كل فرع وخصمها تلقائيًا مع البيع",
+      "بوت واتساب ومسارات n8n للرد على العملاء وإشعار الفاتورة وتقرير المالك اليومي"
+    ],
+    "image": "images/studio-pos-overview.png",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "JavaScript",
+      "n8n",
+      "Docker",
+      "WhatsApp Bot"
+    ],
+    "date": "2026-12"
+  },
+  {
+    "id": "nabd-medical-complex",
+    "category": "dashboard",
+    "title_en": "Nabd Al-Mudawa Medical Complex UI",
+    "title_ar": "نبض المداواة: واجهات نظام مجمع طبي مع مركز واتساب",
+    "description_en": "Arabic medical complex management dashboard unifying reception, doctors, appointments, lab workflows, marketing campaigns, and a WhatsApp AI conversation hub. (Live preview is unavailable because this is a private, password-protected dashboard — screenshots show demo data.)",
+    "description_ar": "نظام ويب عربي لإدارة مجمع طبي يجمع الاستقبال والأطباء والمواعيد والمختبر ومركز محادثات واتساب وحملات العروض في لوحة واحدة. (المعاينة الحية غير متاحة لأن اللوحة محمية بكلمة مرور وخاصة بالعميل — الصور من نسخة عرض تجريبية.)",
+    "highlights_en": [
+      "Operations dashboard surfacing latest bookings and pending lab test orders",
+      "WhatsApp center with bot replies for pricing, scheduling, and lab result alerts",
+      "Seamless handoff between AI bot and reception staff inside conversations",
+      "Doctors, specialties, pricing, schedules, and leave management",
+      "Marketing campaign builder with live mobile message preview"
+    ],
+    "highlights_ar": [
+      "لوحة قيادة لمتابعة مؤشرات التشغيل وأحدث الحجوزات وطلبات التحاليل",
+      "مركز محادثات واتساب لردود البوت على الأسعار والمواعيد وإشعارات التحاليل",
+      "إمكانية تحويل المحادثة من البوت إلى موظف الاستقبال ثم إرجاعها",
+      "إدارة الأطباء والتخصصات والأسعار وجداول العمل والإجازات",
+      "قسم للعروض والحملات التسويقية مع معاينة حية للرسالة على الهاتف"
+    ],
+    "image": "images/nabd-dashboard.png",
+    "tags": [
+      "UI/UX",
+      "Dashboard",
+      "Frontend",
+      "WhatsApp Hub"
+    ],
+    "date": "2026-12"
+  },
+  {
+    "id": "cartoon-joy",
+    "category": "game",
+    "title_en": "Cartoon Joy (Interactive Mini-Games)",
+    "title_ar": "Cartoon Joy — لعبة تفاعلية بثلاث تجارب",
+    "description_en": "Interactive web game featuring three distinct play modes: Stitch treasure adventure, classic Hangman, and Detective Conan mystery solving.",
+    "description_ar": "لعبة ويب تفاعلية بثلاث تجارب مختلفة: مغامرة ستيتش للبحث عن الكنز، لعبة Hangman للكلمات، وحل الألغاز في المحقق كونان.",
+    "highlights_en": [
+      "Stitch Game: explore paths, gather clues, and find the treasure",
+      "Hangman: classic word-guessing challenge with limited attempts",
+      "Detective Conan: analyze clues and solve the mystery before time runs out"
+    ],
+    "highlights_ar": [
+      "Stitch Game: استكشف المسارات واجمع الأدلة للوصول إلى الكنز",
+      "Hangman: لعبة كلمات تعتمد على التخمين الصحيح قبل نفاد المحاولات",
+      "المحقق كونان: حل الألغاز وجمع الأدلة لاستنتاج هوية المجرم"
+    ],
+    "image": "images/cartoon-joy.png",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Game"
+    ],
+    "date": "2025-03",
+    "demo": "https://amiraashraf0210.github.io/Discovery-Game-v2/",
+    "code": "https://github.com/amiraashraf0210/Discovery-Game-v2"
+  }
+]

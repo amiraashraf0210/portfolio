@@ -1,114 +1,241 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="light">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Portfolio — Amira Ashraf</title>
-    <meta name="description" content="Amira Ashraf — Frontend Developer portfolio.">
+    <title>Amira Ashraf — Full-Stack Developer &amp; AI Automation Specialist</title>
+    <meta name="description" content="Amira Ashraf Saber — Full-Stack Developer (Next.js, React.js & .NET) & AI Automation Specialist. Portfolio featuring web apps, WhatsApp bots, n8n workflows, and dashboards.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
     <header class="site-header">
         <div class="container header-row">
-            <nav class="nav">
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
+            <a href="#home" class="brand" dir="ltr">Amira<span>.</span></a>
+
+            <nav class="nav" id="mainNav" aria-label="Main navigation">
+                <a href="#home" class="active" data-i18n="nav.home">Home</a>
+                <a href="#about" data-i18n="nav.about">About</a>
+                <a href="#experience" data-i18n="nav.experience">Experience</a>
+                <a href="#projects" data-i18n="nav.projects">Projects</a>
+                <a href="#skills" data-i18n="nav.skills">Skills</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
             </nav>
-            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">🌓</button>
+
+            <div class="header-actions">
+                <button id="langToggle" class="icon-btn lang-btn" type="button" aria-label="Switch language">AR</button>
+                <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+                <button id="menuToggle" class="icon-btn menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+            </div>
         </div>
     </header>
 
     <main>
-        <section id="home" class="hero hero-pink hero-full reveal" data-reveal>
+        <section id="home" class="hero hero-pink hero-full">
             <div class="aurora" aria-hidden="true"></div>
             <div class="container hero-center">
-                <h1><span class="reveal-shimmer">Hello, I'm <span class="accent">Amira Ashraf</span></span> <span
-                        class="emoji">🌸</span></h1>
-                <p>Full‑Stack Developer — Frontend (HTML, CSS, JavaScript) & Backend (Node.js, .NET C# MVC/Blazor)<br>✨
-                    Turning ideas into beautiful & modern websites</p>
+                <span class="hero-badge" data-i18n="hero.badge">Available for Freelance &amp; Full-Time Roles</span>
+                <h1>
+                    <span data-i18n="hero.greeting">Hello, I'm</span>
+                    <span class="accent" data-i18n="hero.name">Amira Ashraf</span>
+                </h1>
+                <p class="hero-role"><span id="heroTyping">Full-Stack Developer (Next.js, React.js &amp; .NET)</span></p>
+                <p class="hero-sub" data-i18n="hero.sub">Building end-to-end web applications, WhatsApp sales bots, and n8n automation workflows that streamline business operations.</p>
                 <div class="cta center">
-                    <a href="#projects" class="btn primary pill grow">🌷 <span>Get Started</span></a>
-                    <a href="#about" class="btn outline pill grow">💫 <span>Learn More</span></a>
+                    <a href="#projects" class="btn primary pill grow" data-i18n="hero.ctaProjects">Explore Projects</a>
+                    <a href="#contact" class="btn outline pill grow" data-i18n="hero.ctaContact">Get in Touch</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-pill">
+                        <strong>5</strong>
+                        <span data-i18n="stats.projects">Featured Projects</span>
+                    </div>
+                    <div class="stat-pill">
+                        <strong>Full-Stack</strong>
+                        <span data-i18n="stats.stack">Next.js · React · .NET</span>
+                    </div>
+                    <div class="stat-pill">
+                        <strong>AI &amp; Bots</strong>
+                        <span data-i18n="stats.ai">n8n · WhatsApp · LLMs</span>
+                    </div>
                 </div>
             </div>
         </section>
 
         <section id="about" class="section about-gradient reveal" data-reveal>
-            <div class="aurora" aria-hidden="true"></div>
-            <div class="about-wrap container">
+            <div class="container about-wrap">
                 <div class="about-text">
-                    <h2><span class="reveal-shimmer">About Me</span> <span class="emoji">🌸</span></h2>
-                    <p class="lead" data-anim="up">Hi! I'm <strong class="accent-text">Amira</strong> ✨, a
-                        <strong>Computer Science student</strong> passionate about Full‑Stack Development.
-                    </p>
-                    <p class="lead" data-anim="right">I practice by building <strong
-                            class="accent-text">dashboards</strong>, <strong class="accent-text">ERP modules</strong>,
-                        and full websites. I love <strong class="accent-text">smooth and elegant user
-                            experiences</strong> and turning ideas into real designs.</p>
-                    <p class="lead" data-anim="left">My tools: <strong class="accent-text">HTML, CSS, JavaScript,
-                            Node.js, .NET (C#) — MVC & Blazor</strong>. I focus on UI/UX, tiny details, and calm colors
-                        ✨</p>
-                    <div class="cta" data-anim="up">
-                        <a href="#projects" class="btn primary pill grow">🌷 See My Work</a>
+                    <span class="section-eyebrow" data-i18n="about.eyebrow">Who I Am</span>
+                    <h2 data-i18n="about.title">About Me</h2>
+                    <p class="lead" data-i18n="about.p1">I'm <strong>Amira Ashraf Saber</strong>, a Computer Science student at Suez Canal University and a <strong>Full-Stack Developer &amp; AI Automation Specialist</strong> based in Port Said, Egypt.</p>
+                    <p data-i18n="about.p2">I specialize in building modern web applications with <strong>React.js, Next.js, TypeScript, and .NET (C#, ASP.NET Core, Web APIs)</strong>, alongside intelligent <strong>WhatsApp bots, n8n workflows, and API integrations</strong> connecting stores and clinics with Shopify, Paymob, and custom dashboards.</p>
+                    <p data-i18n="about.p3">I start by understanding the core business goal, break work into clear milestones, and deliver clean, responsive products with documentation.</p>
+                    <div class="cta">
+                        <a href="https://github.com/amiraashraf0210" target="_blank" rel="noopener" class="btn primary pill grow">GitHub</a>
                     </div>
                 </div>
-                <div class="about-photo" data-anim="right">
+                <div class="about-photo">
                     <div class="photo-frame">
-                        <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?q=80&w=1080&auto=format&fit=crop"
-                            alt="Female programmer coding" loading="lazy">
+                        <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?q=80&w=1080&auto=format&fit=crop" alt="Developer workspace with laptop" loading="lazy">
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="projects" class="section container reveal" data-reveal>
-            <h2>My Projects</h2>
-            <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+        <section id="experience" class="section container reveal" data-reveal>
+            <span class="section-eyebrow" data-i18n="exp.eyebrow">Background</span>
+            <h2 data-i18n="exp.title">Experience &amp; Education</h2>
+            <div class="timeline-grid">
+                <article class="info-card">
+                    <div class="info-head">
+                        <span class="info-badge" data-i18n="exp.internBadge">Internship</span>
+                        <span class="info-date">Oct 2024 – Apr 2025</span>
+                    </div>
+                    <h3 data-i18n="exp.depiRole">Full-Stack .NET Web Developer Intern</h3>
+                    <p class="info-org" data-i18n="exp.depiOrg">Digital Egypt Pioneers Initiative (DEPI)</p>
+                    <ul class="info-list">
+                        <li data-i18n="exp.depi1">Built responsive front-end interfaces using HTML5, CSS3, and JavaScript alongside .NET Core Web APIs.</li>
+                        <li data-i18n="exp.depi2">Gained hands-on experience in C#, .NET Core, and ASP.NET MVC within an agile team environment.</li>
+                        <li data-i18n="exp.depi3">Collaborated with teammates to deliver a complete, functional web application on schedule.</li>
+                    </ul>
+                </article>
+
+                <article class="info-card">
+                    <div class="info-head">
+                        <span class="info-badge edu" data-i18n="exp.eduBadge">Education</span>
+                        <span class="info-date">Oct 2023 – Present</span>
+                    </div>
+                    <h3 data-i18n="exp.eduRole">B.Sc. in Computers and Informatics</h3>
+                    <p class="info-org" data-i18n="exp.eduOrg">Suez Canal University — Ismailia, Egypt</p>
+                    <ul class="info-list">
+                        <li data-i18n="exp.edu1">GPA: 2.81 — Grade: Very Good.</li>
+                        <li data-i18n="exp.edu2">Coursework: OOP, Data Structures &amp; Algorithms, Databases, Web Development.</li>
+                    </ul>
+                </article>
+
+                <article class="info-card">
+                    <div class="info-head">
+                        <span class="info-badge vol" data-i18n="exp.volBadge">Volunteer</span>
+                        <span class="info-date">Oct 2024 – Oct 2025</span>
+                    </div>
+                    <h3 data-i18n="exp.mishRole">Vice IT</h3>
+                    <p class="info-org">Mish Hackers</p>
+                    <p class="info-desc" data-i18n="exp.mishDesc">Supported technical operations, team coordination, and event technology initiatives.</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="info-head">
+                        <span class="info-badge vol" data-i18n="exp.volBadge">Volunteer</span>
+                        <span class="info-date">Sep 2024 – Sep 2025</span>
+                    </div>
+                    <h3 data-i18n="exp.devzoneRole">Problem Solving Mentor</h3>
+                    <p class="info-org">DevZone</p>
+                    <p class="info-desc" data-i18n="exp.devzoneDesc">Mentored students in competitive programming, algorithmic thinking, and debugging strategies.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-band reveal" data-reveal>
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="section-eyebrow" data-i18n="proj.eyebrow">Selected Work</span>
+                        <h2 data-i18n="proj.title">Featured Projects</h2>
+                    </div>
+                    <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects">
+                        <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter.all">All</button>
+                        <button type="button" class="filter-btn" data-filter="ai" data-i18n="filter.ai">AI &amp; Bots</button>
+                        <button type="button" class="filter-btn" data-filter="web" data-i18n="filter.web">Web Apps</button>
+                        <button type="button" class="filter-btn" data-filter="dashboard" data-i18n="filter.dashboard">Dashboards</button>
+                        <button type="button" class="filter-btn" data-filter="game" data-i18n="filter.game">Games</button>
+                    </div>
+                </div>
+                <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+            </div>
         </section>
 
         <section id="skills" class="section container reveal" data-reveal>
-            <h2 class="reveal-shimmer">My Skills</h2>
-            <div class="skills-list" id="skillsProgress"></div>
+            <span class="section-eyebrow" data-i18n="skills.eyebrow">Capabilities</span>
+            <h2 data-i18n="skills.title">Technical Skills</h2>
+            <div class="skills-grid" id="skillsGrid"></div>
+
+            <div class="extra-meta-grid">
+                <div class="meta-card">
+                    <h3 data-i18n="courses.title">Courses &amp; Training</h3>
+                    <ul class="chips">
+                        <li>Front-End Development (React.js)</li>
+                        <li>AI Automation &amp; Workflows</li>
+                        <li>.NET Web Development</li>
+                        <li>Competitive Problem Solving</li>
+                    </ul>
+                </div>
+                <div class="meta-card">
+                    <h3 data-i18n="langs.title">Languages</h3>
+                    <ul class="chips">
+                        <li data-i18n="langs.ar">Arabic — Native</li>
+                        <li data-i18n="langs.en">English — Good</li>
+                        <li data-i18n="langs.de">German — Basic</li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
-        <section id="contact" class="section container reveal" data-reveal>
-            <h2>Get in Touch</h2>
-            <p>Feel free to reach out via any of the platforms below 🌸</p>
-            <div class="contact-cards">
-                <a class="card" href="https://www.linkedin.com/in/amira-ashraf-5578b6305/" target="_blank"
-                    rel="noopener">
-                    <strong>LinkedIn</strong>
-                    <span>linkedin.com/in/amira-ashraf-5578b6305</span>
-                </a>
-                <a class="card" href="https://github.com/amiraashraf0210" target="_blank" rel="noopener">
-                    <strong>GitHub</strong>
-                    <span>github.com/amiraashraf0210</span>
-                </a>
-                <a class="card" href="tel:01018690996">
-                    <strong>Phone</strong>
-                    <span>01018690996</span>
-                </a>
-                <a class="card" href="mailto:amiraashraf0210@gmail.com">
-                    <strong>Email</strong>
-                    <span>amiraashraf0210@gmail.com</span>
-                </a>
+        <section id="contact" class="section contact-band reveal" data-reveal>
+            <div class="container">
+                <span class="section-eyebrow" data-i18n="contact.eyebrow">Let's Talk</span>
+                <h2 data-i18n="contact.title">Get in Touch</h2>
+                <p class="contact-sub" data-i18n="contact.sub">Available for web development projects, WhatsApp automation bots, and full-stack roles.</p>
+                <div class="contact-cards">
+                    <a class="card" href="https://www.linkedin.com/in/amira-ashraf-5578b6305/" target="_blank" rel="noopener">
+                        <strong>LinkedIn</strong>
+                        <span>linkedin.com/in/amira-ashraf-5578b6305</span>
+                    </a>
+                    <a class="card" href="https://github.com/amiraashraf0210" target="_blank" rel="noopener">
+                        <strong>GitHub</strong>
+                        <span>github.com/amiraashraf0210</span>
+                    </a>
+                    <a class="card" href="tel:01018690996">
+                        <strong data-i18n="contact.phone">Phone</strong>
+                        <span>01018690996</span>
+                    </a>
+                    <a class="card" href="mailto:amiraashraf0210@gmail.com">
+                        <strong data-i18n="contact.email">Email</strong>
+                        <span>amiraashraf0210@gmail.com</span>
+                    </a>
+                </div>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
-        <div class="container">
-            <small>© <span id="year"></span> Amira Ashraf — Made with ❤️</small>
+        <div class="container footer-row">
+            <small>© <span id="year"></span> Amira Ashraf Saber</small>
+            <small data-i18n="footer.location">Port Said, Egypt</small>
         </div>
     </footer>
+
+    <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-panel">
+            <button type="button" class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+            <div class="modal-image-wrap">
+                <img id="modalImage" src="" alt="">
+            </div>
+            <div class="modal-body">
+                <span id="modalDate" class="modal-date"></span>
+                <h3 id="modalTitle"></h3>
+                <p id="modalDesc"></p>
+                <h4 data-i18n="modal.highlights">Key Highlights</h4>
+                <ul id="modalHighlights" class="modal-highlights"></ul>
+                <div id="modalTags" class="tags"></div>
+                <div id="modalActions" class="actions"></div>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js" defer></script>
 </body>
